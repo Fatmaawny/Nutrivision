@@ -1,78 +1,43 @@
 # Mealio 
 
-Mealio is a Flutter mobile application that helps users track their daily nutrition and maintain a healthy lifestyle. Users can manage their health goals, monitor their food and water intake, and track their progress over time.
-
-The app also provides AI-powered meal recommendations and nutritional information to help users make better food choices.
+Mealio is a Flutter mobile application that helps users track their daily nutrition and maintain a healthy lifestyle. It allows users to manage their health information, track food and water intake, calculate their BMI and daily calorie goals, and monitor their weekly progress.
 
 ## Features
 
-### 1. Authentication & User Profile
-- User login and authentication.
-- Collect and manage personal information.
-- Store user data using Firebase.
-- Personalize nutrition goals based on user information.
-
-### 2. Home Screen
-- Display an overview of the user's daily nutritional information.
-- Show nutrition statistics and health goals.
-- Provide quick access to the main application features.
-
-### 3. BMI & Calorie Goals
-- Calculate the user's Body Mass Index (BMI).
-- Calculate daily calorie requirements based on personal information and activity level.
-- Display the daily calorie goal.
-- Track progress toward calorie goals.
-
-### 4. Water Tracking
-- Display the user's daily water intake goal.
-- Record daily water consumption.
-- Track progress toward the water goal.
-
-### 5. Meals & Nutrition Tracking
-- Browse a list of suggested meals.
-- Select meals and add them to the daily food log.
-- Create custom meals.
-- Save meals based on their corresponding dates.
-- Track daily calorie consumption.
-- Monitor protein, carbohydrates, and fats intake.
-- Compare daily calorie intake with the user's calorie goal.
-
-### 6. Weekly Progress
-- Track daily calorie consumption throughout the week.
-- Monitor weekly protein, carbohydrates, and fats intake.
-- Track daily water consumption.
-- View progress toward nutritional and hydration goals.
-- Display weekly statistics using charts and progress indicators.
-
-### 7. AI Meal Recommendations
-- Get meal recommendations using an AI API.
-- Explore similar meal suggestions.
-- Generate nutritional information for meals.
+- **User Authentication:** Sign up and log in using email and password or Google Sign-In.
+- **User Profile:** Add and manage personal and health information.
+- **BMI Calculator:** Calculate BMI based on height and weight.
+- **Calorie Goal:** Calculate daily calorie needs based on user information and activity level.
+- **Nutrition Tracking:** Search for food and view its nutritional information.
+- **Meal Management:** View meals and save favorite meals.
+- **Water Tracking:** Track daily water intake and monitor water goals.
+- **AI Assistant:** Get meal suggestions and ask questions about food and its nutritional information using Gemini AI.
+- **Weekly Progress:** View weekly nutrition and water tracking statistics.
 
 ## Technologies & Tools
 
 - **Flutter & Dart:** Mobile application development.
-- **Firebase Authentication:** User authentication.
-- **Cloud Firestore:** Storing user profiles, meals, and daily tracking data.
-- **Dio:** Handling API requests.
-- **FL Chart:** Displaying nutrition and weekly progress charts.
-- **Shared Preferences:** Local data storage.
+- **Firebase Authentication:** User authentication and Google Sign-In.
+- **Cloud Firestore:** Store and manage user data.
+- **Firebase AI Logic (Gemini):** AI-powered meal suggestions and food information.
+- **Dio:** Handle API requests.
+- **FL Chart:** Display nutrition and weekly progress charts.
+- **Flutter Secure Storage:** Securely store authentication information.
+- **SharedPreferences:** Store local application preferences.
+- **Image Picker:** Select images from the device.
 - **Google Fonts:** Custom fonts.
-- **Image Picker:** Selecting images from the device.
 - **Flutter Animate & Animate Do:** UI animations.
-- **Animated Toggle Switch:** Interactive toggle components.
+- **Animated Toggle Switch:** Toggle UI elements.
 
-## Getting Started
-
-### Prerequisites
+## System Requirements
 
 - Flutter SDK
-- Dart SDK 
+- Dart SDK 3.6.0 or later
 - Android Studio or VS Code
-- A Firebase project
-- Required API credentials
+- Android device or emulator
+- Internet connection
 
-### Installation
+## Installation & Getting Started
 
 1. Clone the repository:
 
@@ -80,23 +45,21 @@ The app also provides AI-powered meal recommendations and nutritional informatio
    git clone https://github.com/Fatmaawny/Nutrivision.git
    ```
 
-2. Navigate to the project directory:
+2. Open the project folder:
 
    ```bash
-   cd mealio
+   cd Nutrivision
    ```
 
-3. Install dependencies:
+3. Install the dependencies:
 
    ```bash
    flutter pub get
    ```
 
-4. Configure Firebase for the project.
+4. Configure Firebase and the required services.
 
-5. Add the required API credentials.
-
-6. Run the application:
+5. Run the application:
 
    ```bash
    flutter run
@@ -104,18 +67,61 @@ The app also provides AI-powered meal recommendations and nutritional informatio
 
 ## Firebase Configuration
 
-Mealio uses Firebase Authentication and Cloud Firestore.
+Mealio uses Firebase Authentication, Cloud Firestore, and Firebase AI Logic.
 
-To set up Firebase:
+To configure Firebase:
 
 1. Create a project in the Firebase Console.
-2. Register your application.
-3. Add the required Firebase configuration files.
-4. Enable the authentication providers used by the application.
-5. Set up Cloud Firestore and configure its security rules.
+2. Add your Android application to the Firebase project.
+3. Configure Firebase for your Flutter project.
+4. Enable the required authentication methods.
+5. Create a Cloud Firestore database and configure its security rules.
+6. Set up Firebase AI Logic to use Gemini.
+
+Make sure the Firebase configuration is correct before running the application.
 
 ## API Configuration
 
-The application uses an AI API to provide meal recommendations and nutritional information.
+The application uses external APIs to retrieve food and nutrition information.
 
-Make sure to configure the required API key before using these features.
+Make sure the required API endpoints and configurations are available before running the application.
+
+Keep API keys and sensitive configuration details private. Avoid uploading credentials to GitHub.
+
+## Running the Application
+
+To check available devices:
+
+```bash
+flutter devices
+```
+
+To run the application on a specific device:
+
+```bash
+flutter run -d DEVICE_ID
+```
+
+## Build APK
+
+To generate a release APK, run:
+
+```bash
+flutter build apk --release
+```
+
+The generated APK can be found at:
+
+```text
+build/app/outputs/flutter-apk/app-release.apk
+```
+
+## Deployment & Download
+
+**App Name:** Mealio
+
+**Version:** 1.0.0
+
+**Platform:** Android
+
+[Download Mealio APK](https://github.com/Fatmaawny/Nutrivision/releases/tag/v1.0.0)
